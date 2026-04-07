@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|c:\\users\\lorenzo\\desktop\\c sharp\\fantasiapark\\fantasiapark\\formattrazioni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|solutionrelative:fantasiapark\\formattrazioni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|c:\\users\\lorenzo\\desktop\\c sharp\\fantasiapark\\fantasiapark\\formgiostre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|solutionrelative:fantasiapark\\formgiostre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\fantasiapark\\formbiglietti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|solutionrelative:fantasiapark\\formbiglietti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|c:\\users\\lorenzo\\desktop\\c sharp\\fantasiapark\\fantasiapark\\formbiglietti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|solutionrelative:fantasiapark\\formbiglietti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|c:\\users\\lorenzo\\desktop\\c sharp\\fantasiapark\\fantasiapark\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|solutionrelative:fantasiapark\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\fantasiapark\\formattrazioni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|solutionrelative:fantasiapark\\formattrazioni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|c:\\users\\lorenzo\\desktop\\c sharp\\fantasiapark\\fantasiapark\\formgiostre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|solutionrelative:fantasiapark\\formgiostre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\fantasiapark\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D68D5ADE-7C81-FB02-9BBA-5CAE66EF74AD}|FantasiaPark\\FantasiaPark.csproj|solutionrelative:fantasiapark\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\Form1.cs",
+              "RelativeDocumentMoniker": "FantasiaPark\\Form1.cs",
+              "ToolTip": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\Form1.cs",
+              "RelativeToolTip": "FantasiaPark\\Form1.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T06:15:43.742Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormBiglietti.cs",
+              "DocumentMoniker": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormBiglietti.cs",
+              "RelativeDocumentMoniker": "FantasiaPark\\FormBiglietti.cs",
+              "ToolTip": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormBiglietti.cs",
+              "RelativeToolTip": "FantasiaPark\\FormBiglietti.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAcwIsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T12:31:10.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormAttrazioni.cs",
+              "DocumentMoniker": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormAttrazioni.cs",
+              "RelativeDocumentMoniker": "FantasiaPark\\FormAttrazioni.cs",
+              "ToolTip": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormAttrazioni.cs",
+              "RelativeToolTip": "FantasiaPark\\FormAttrazioni.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAcwKYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T12:27:07.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormGiostre.cs",
+              "DocumentMoniker": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormGiostre.cs",
+              "RelativeDocumentMoniker": "FantasiaPark\\FormGiostre.cs",
+              "ToolTip": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormGiostre.cs",
+              "RelativeToolTip": "FantasiaPark\\FormGiostre.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T12:26:54.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormAttrazioni.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormAttrazioni.cs",
+              "RelativeDocumentMoniker": "FantasiaPark\\FormAttrazioni.cs",
+              "ToolTip": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormAttrazioni.cs [Progettazione]",
+              "RelativeToolTip": "FantasiaPark\\FormAttrazioni.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T16:58:09.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormGiostre.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormGiostre.cs",
+              "RelativeDocumentMoniker": "FantasiaPark\\FormGiostre.cs",
+              "ToolTip": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormGiostre.cs [Design]",
+              "RelativeToolTip": "FantasiaPark\\FormGiostre.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T16:53:23.346Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormBiglietti.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormBiglietti.cs",
+              "RelativeDocumentMoniker": "FantasiaPark\\FormBiglietti.cs",
+              "ToolTip": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\FormBiglietti.cs [Progettazione]",
+              "RelativeToolTip": "FantasiaPark\\FormBiglietti.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T16:45:01.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\Form1.cs",
+              "RelativeDocumentMoniker": "FantasiaPark\\Form1.cs",
+              "ToolTip": "C:\\Users\\lorenzo\\Desktop\\c sharp\\FantasiaPark\\FantasiaPark\\Form1.cs [Progettazione]",
+              "RelativeToolTip": "FantasiaPark\\Form1.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T16:36:21.304Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
