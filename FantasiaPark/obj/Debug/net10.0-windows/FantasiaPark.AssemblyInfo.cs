@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FantasiaPark")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+322be9cd039e3b2977252ff116ce92bc56260a2f")]
 [assembly: System.Reflection.AssemblyProductAttribute("FantasiaPark")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FantasiaPark")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

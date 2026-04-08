@@ -34,6 +34,7 @@
             btnAttrazioni = new Button();
             btnEsci = new Button();
             lblDescrizione = new Label();
+            btnAudio = new Button();
             SuspendLayout();
             // 
             // btnGestione
@@ -92,12 +93,24 @@
             lblDescrizione.TabIndex = 2;
             lblDescrizione.Text = "Software di Gestione";
             // 
+            // btnAudio
+            // 
+            btnAudio.Image = (Image)resources.GetObject("btnAudio.Image");
+            btnAudio.Location = new Point(12, 415);
+            btnAudio.Name = "btnAudio";
+            btnAudio.Size = new Size(95, 23);
+            btnAudio.TabIndex = 7;
+            btnAudio.Text = " ";
+            btnAudio.UseVisualStyleBackColor = true;
+            btnAudio.Click += btnAudio_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             ClientSize = new Size(800, 450);
+            Controls.Add(btnAudio);
             Controls.Add(btnEsci);
             Controls.Add(btnAttrazioni);
             Controls.Add(btnGiostre);
@@ -115,5 +128,6 @@
         private Button btnAttrazioni;
         private Button btnEsci;
         private Label lblDescrizione;
+        private Button btnAudio;
     }
 }

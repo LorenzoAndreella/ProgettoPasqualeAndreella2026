@@ -16,29 +16,55 @@ namespace FantasiaPark
             Turbo_Ruota,
             Volo_dei_Pirati
         }
-        int[] num = new int[3] { 0, 0, 0 };
-        int pers;
+
+        struct DatiGiostre
+        {
+            public Giostre giostra;
+            public int max;
+            public int persone;
+
+            public DatiGiostre(Giostre giostra, int max, int persone)
+            {
+                this.giostra = giostra;
+                this.max = max;
+                this.persone = persone; 
+            }
+
+            public string Stampa()
+            {
+                return $"{giostra};{max};{persone}";
+            }
+        }
+        DatiGiostre[] dati = new DatiGiostre[3];
+        
+        int[] max = new int[3] { 6, 4, 8};
         public FormGiostre()
         {
             InitializeComponent();
-            cmbGiostre.DataSource = Enum.GetValues(typeof(Giostre));
-        }
+            int[] persone = new int[3];
 
-        private int NumeroPers()
-        {
-            switch (cmbGiostre.SelectedIndex)
+            cmbGiostre.DataSource = Enum.GetValues(typeof(Giostre));
+            if (!File.Exists("giostre.csv"))
             {
-                case 0:
-                    pers = 6;
-                    break;
-                case 1:
-                    pers = 4;
-                    break;
-                case 2:
-                    pers = 8;
-                    break;
+                string intestazione = "Giostra;Max;PersoneAttuali";
+                File.AppendAllLines("giostre.csv", new string[] { intestazione });
+                persone = new int[] { 0, 0, 0 };
             }
-            return pers;
+            else
+            {
+                string[] righe = File.ReadAllLines("giostre.csv");
+                for (int i = 1; i < righe.Length; i++)
+                {
+                    string[] riga = righe[i].Split(';');
+                    persone[i - 1] = int.Parse(riga[2]);
+                }
+            }
+
+            for (int i = 0; i < 3; i++)
+            {
+                dati[i] = new DatiGiostre((Giostre)i, max[i], persone[i]);
+                ScritturaCode(i);
+            }
         }
 
         private void btnAggiungi_Click(object sender, EventArgs e)
@@ -50,42 +76,51 @@ namespace FantasiaPark
                 txtAggiunta.Clear();
                 return;
             }
-            num[cmbGiostre.SelectedIndex] += coda;
-            ScritturaCode();
+            dati[cmbGiostre.SelectedIndex].persone += coda;
+            ScritturaCode(cmbGiostre.SelectedIndex);
+            AggiornoFile();
             txtAggiunta.Clear();
         }
 
         private void btnPartire_Click(object sender, EventArgs e)
         {
-            pers = NumeroPers();
-
-            if ((num[cmbGiostre.SelectedIndex] - pers) < 0)
+            int i = cmbGiostre.SelectedIndex;
+            if (dati[i].persone - dati[i].max < 0)
             {
-                num[cmbGiostre.SelectedIndex] = 0;
+                dati[i].persone = 0;
             }
             else
             {
-                num[cmbGiostre.SelectedIndex] -= pers;
+                dati[i].persone -= dati[i].max;
             }
-            ScritturaCode();
+            ScritturaCode(i);
         }
 
-        private void ScritturaCode()
+        private void ScritturaCode(int i)
         {
-            switch (cmbGiostre.SelectedIndex)
+            switch (i)
             {
                 case 0:
-                    txtCodaMontagne.Text = num[cmbGiostre.SelectedIndex].ToString();
+                    txtCodaMontagne.Text = dati[i].persone.ToString();
                     break;
                 case 1:
-                    txtCodaTurbo.Text = num[cmbGiostre.SelectedIndex].ToString();
+                    txtCodaTurbo.Text = dati[i].persone.ToString();
                     break;
                 case 2:
-                    txtCodaPirati.Text = num[cmbGiostre.SelectedIndex].ToString();
+                    txtCodaPirati.Text = dati[i].persone.ToString();
                     break;
             }
+            AggiornoFile();
         }
-
+        private void AggiornoFile()
+        {
+            string intestazione = "Giostra;Max;PersoneAttuali";
+            File.WriteAllLines("giostre.csv", new string[] { intestazione });
+            for (int i = 0; i < 3; i++)
+            {
+                File.AppendAllLines("giostre.csv", new string[] { dati[i].Stampa() });
+            }
+        }
         private void txtAggiunta_KeyPress(object sender, KeyPressEventArgs e)
         {
             if (!Char.IsNumber(e.KeyChar) && e.KeyChar != (char)Keys.Back && e.KeyChar != (char)Keys.Clear)
